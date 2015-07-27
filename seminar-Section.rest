@@ -1,0 +1,107 @@
+<!-- seminar Section -->
+<section id="seminar" class="bg-light-gray">
+<div class="container">
+<div class="row">
+<div class="col-lg-12 text-center">
+<h2 class="section-heading">セミナー紹介</h2>
+<h3 class="section-subheading text-muted">CMSをどのように生かすか。注目のラインナップ、見逃したらもったいない！</h3>
+</div>
+<!-- /col-lg-12 -->
+</div>
+<!-- /row -->
+
+<div class="row">
+<div id="fujita" class="col-sm-6">
+<div class="team-member">
+<img src="img/seminar/fujita-taku.jpg" class="img-responsive img-circle" alt="藤田 拓さんの写真">
+<h4>10年間CMS案件をやってきて出会ったあんなコトこんなコト</h4>
+<p class="text-left">2004年にMovable Typeでコーポレートサイトまるごと管理案件を受けて以来、あっという間に10年以上が過ぎてしまいました。<br>
+その間に、日本で全然知られていなかったExpressionEngineで某メディアさんの公式サイトを納めたり、eZ PublishというエンタープライズCMSの日本支社をやったり、はたまたCMS案件でのヘビーなデスマーチとか、いろいろ甘酸っぱい思い出があります。<br>
+今回は、きっとハタからみたらCMS漬けな僕が、これまでやってきて気づいたCMS選択のポイントやCMS案件の落とし穴とかをメインにお話を進めつつ、今後はどういうCMS案件の展開になるのか、という僕なりの考えで締めくくればと思います。</p>
+<h5>藤田 拓<span>Fujita Taku</span></h5>
+<p>言問株式会社 代表取締役</p>
+<p class="text-left">富山県高岡市出身。東京大学教養学部中退。大学在学中にUNIXに触れ、システム系へ。 2004年に株式会社ミツエーリンクスへ入社し、2008年より取締役就任。ウェブ標準、ブログ、CMS、ソーシャルメディア関連の案件に携わる。 2011年独立し言問株式会社を設立し代表取締役として活動。様々なCMSを扱い、実装のみならずCMS選定／RFP作成のお手伝いも。<br>
+2015年6月よりミツエーリンクス取締役（非常勤）としても活動。</p>
+</div>
+<!-- /team-member -->
+</div>
+<!-- /col-sm-6 -->
+
+<div id="matunoo" class="col-sm-6">
+<div class="team-member">
+<img src="img/seminar/matunoo.jpg" class="img-responsive img-circle" alt="松野尾 絢三さんの写真">
+<h4>ウェブサイト制作要件を「見える化」する！中小企業のためのヒアリング術入門</h4>
+<p class="text-left">あなたは、中小企業の社長や担当者から要件をしっかり聞き出せてますか？ <br>
+「かっこいいやつ」「めっちゃ売上の上がるサイト」という抽象的な要望から、具体的なターゲットやゴールを見つけるためにまず最初に実施する「ヒアリング」。<br>
+しかしながら、聞きたいことをストレートに聞いても、中々答えが帰ってこないのが「ヒアリング」。私達はその答えを、クライアントと一緒に探しださなければなりません。<br>
+今回はその「ヒアリング」に焦点を置きつつも、「聞き手」ではなく「一緒に考える」というスタンスからクライアント企業とサイト制作を進めていく為の第一歩を、ツールや手法を紹介しながらお話ししたいと思います。</p>
+
+<h5>松野尾 絢三<span>Matunoo Junzo</span></h5>
+<p>合同会社ワイヤーフレームズ 代表社員<br>
+NPO法人クリエイター育成協会 理事</p>
+<p class="text-left">中小企業のWebサイトのディレクション・制作からキャリアをスタートし、現在はシステム開発のプロジェクトマネージャーとフロントエンドの設計／UXの考察とプログラミングを担当。<br>
+クリエイター育成協会では、理事としてFAAVO京都の運営やインターンの教育、福祉事業の立ち上げなども行う。<br>
+JavaScriptが大好物。Backboneメインで、他にもいろんなフレームワークを使ってみたいなと思っている今日このごろ。
+特技は2次会や懇親会の司会。</p>
+</div>
+<!-- /team-member -->
+</div>
+<!-- /col-sm-6 -->
+</div>
+<!-- /row -->
+
+<div class="row">
+<div id="oguri" class="col-sm-6">
+<div class="team-member">
+<img src="img/seminar/oguri.jpg" class="img-responsive img-circle" alt="小栗 朋真さんの写真">
+<h4>ゴールを共有するためのフレームワーク「PGST」</h4>
+<h5>小栗 朋真<span>Oguri Tomomichi</span></h5>
+<p>株式会社TAM 取締役 / ディレクターチームリーダー</p>
+<p class="text-left">1999年大阪大学卒業後、TAMへ入社。コピーライター、プランナーを経てディレクター/プロデューサーへ転身し、Webサービスの立ち上げなど、大手企業の大型プロジェクトを多数手がける。特に、道筋の決まっていない困難な案件のプロマネが得意。趣味の野宿で培ったタフネスを日々発揮している。</p>
+</div>
+<!-- /team-member -->
+</div>
+<!-- /col-sm-6 -->
+
+<div id="fukazawa" class="col-sm-6">
+<div class="team-member">
+<img src="img/seminar/fukazawa.jpg" class="img-responsive img-circle" alt="深沢 幸治郎さんの写真">
+<h4>ノーモア特盛。町のウェブ屋が「あえてCMSの機能をダイエットする」ことから提案する理由</h4>
+<h5>深沢 幸治郎<span>Fukazawa Kojiro</span></h5>
+<p>水交デザインオフィス代表 / JUSO Coworking運営</p>
+<p class="text-left">フリーのウェブ制作者・デザイナー。<br>
+2009年に「水交デザインオフィス」を立ちあげ。サイトの企画からデザイン、WordPressを中心とした各種CMSの導入運用までを守備範囲としながら、さまざまな企業サイトや各種ウェブメディアを開発・管理している。<br>
+2010年12月、日本最初期のコワーキングスペースのひとつ「JUSO Coworking」を設立。関西のクリエイターや子育て世代をはじめとする様々な立場・職業をもつ人々のハブとなるスペースとなる。<br>
+おもな制作実績に「介護ライブラリ」「WAY OUT WEST Archives」など。</p>
+</div>
+<!-- /team-member -->
+</div>
+<!-- /col-sm-6 -->
+</div>
+<!-- /row -->
+
+<div class="row">
+<div id="noda" class="col-sm-6">
+<div class="team-member">
+<img src="img/seminar/noda.jpg" class="img-responsive img-circle" alt="野田 純生さんの写真">
+<h4>CMSを軸にした成長するウェブ制作会社の事業《しくみ》再構築</h4>
+<p class="text-left">クライアントからの受託契約でウェブサイトの構築やCMSの導入を支援する小さなウェブ制作会社は数多く存在しますが、その中で存在感を発揮し、競争力のある会社にしていくために何が必要でしょうか。人材面の充実や会社のノウハウや実績などは確かに大切な要素ですが、これらは一朝一夕に身につき効果を生み出せるものではありません。</p>
+<p class="text-left">受託のウェブ制作主体の事業から自社ブランドのCMSパッケージ(PowerCMS)の提供、カスタマイズ、サイト構築中心の事業にシフトしたことにより3年後には250%の年商を実現、さらに成長を続けるアルファサードの取り組みから、自社製品やサービスを軸にウェブ制作会社の事業《しくみ》を再構築し業績を伸ばすヒントをご紹介します。</p>
+<h5>野田 純生<span>Noda Sumio</span></h5>
+<p>アルファサード 代表取締役</p>
+<p class="text-left">2003年11月アルファサード株式会社(前アルファサード有限会社)を設立、代表取締役社長に就任。ウェブアクセシビリティを重視したサイト制作をモットーに、数多くの企業・公共機関のサイト制作に携わる。<br>
+CPAN Author。Movable Typeのプラグイン作成が得意でMTコミュニティの中心的存在。<br>
+2007年11月商用CMS「PowerCMS」を提供開始。PowerCMSは既に1000サイト以上に導入されている。<br>
+著書に「Movable Typeプロフェッショナル・スタイル(毎日コミュニケーションズ)」「Movable Typeによる実用サイト構築術(技術評論社)」「インターネット&Webの必須常識100(ワークスコーポレーション)」(いずれも共著)。</p>
+</div>
+<!-- /team-member -->
+</div>
+<!-- /col-sm-6 -->
+
+</div>
+<!-- /row -->
+
+</div>
+<!-- /container -->
+</section>
+<!-- /seminar --><!-- /end seminar -->
