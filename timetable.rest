@@ -1,0 +1,172 @@
+<!-- timetable Section -->
+<section id="timetable">
+<div class="container">
+
+<div class="row">
+<div class="col-lg-12 text-center">
+<h2 class="section-heading">タイムテーブル</h2>
+<h3 class="section-subheading text-muted">セミナーとCMSセミナーの二種類。もちろんセミナー中も各CMSブースで質問を受け付けてます。</h3>
+</div>
+<!-- /col-lg-12 -->
+</div>
+<!-- /row -->
+
+<div class="row">
+<div class="col-lg-12">
+
+<table class="table table-bordered">
+<thead>
+  <tr class="warning">
+    <th>ルーム</th>
+    <th>ルーム3</th>
+    <th>ルーム1</th>
+  </tr>
+  <tr class="warning">
+    <th>名称</th>
+    <th>セミナー</th>
+    <th>CMSセミナー</th>
+  </tr>
+  <tr class="active">
+    <th>定員</th>
+    <th>100名</th>
+    <th>50名</th>
+  </tr>
+</thead>
+<tbody>
+<tr>
+  <td class="active">10:30</td>
+  <td colspan="2">開場</td>
+</tr>
+<tr>
+  <td class="active">11:00</td>
+  <td>オリエンテーション</td>
+  <td>-</td>
+</tr>
+<tr>
+  <td class="active">11:20</td>
+  <td rowspan="2">
+  <dl class="seminar-list">
+  <dt><a class="page-scroll" href="#fujita">基調講演：10年間CMS案件をやってきて出会ったあんなコトこんなコト</a></dt>
+  <dd>藤田 拓</dd>
+  </dl>
+  </td>
+  <td>a-blog cms</td>
+</tr>
+<tr>
+  <td class="active">11:40</td>
+  <td>concrete5</td>
+</tr>
+<tr>
+  <td class="active">12:00</td>
+  <td rowspan="2">
+  <dl>昼休み</td>
+  <td>Contao</td>
+</tr>
+<tr>
+  <td class="active">12:20</td>
+  <td></td>
+</tr>
+<tr>
+  <td class="active">12:40</td>
+  <td rowspan="2">
+  <dl class="seminar-list">
+  <dt><a class="page-scroll" href="#matunoo">ウェブサイト制作案件を「見える化」する！中小企業のためのヒアリング術入門</a></dt>
+  <dd>松野尾 絢三</dd>
+  </dl>
+  </td>
+  <td>Drupal</td>
+</tr>
+<tr>
+  <td class="active">13:00</td>
+  <td>Jimdo</td>
+</tr>
+<tr>
+  <td class="active">13:20</td>
+  <td>休憩</td>
+  <td></td>
+</tr>
+<tr>
+  <td class="active">13:40</td>
+  <td rowspan="2">
+  <dl class="seminar-list">
+  <dt><a class="page-scroll" href="#oguri">ゴールを共有するためのフレームワーク「PGST」</a></dt>
+  <dd>小栗 朋真</dd>
+  </dl>
+  </td>
+  <td>Joomla!</td>
+</tr>
+<tr>
+  <td class="active">14:00</td>
+  <td>MODX</td>
+</tr>
+<tr>
+  <td class="active">14:20</td>
+  <td>休憩</td>
+  <td></td>
+</tr>
+<tr>
+  <td class="active">14:40</td>
+  <td rowspan="2">
+  <dl class="seminar-list">
+  <dt><a class="page-scroll" href="#fukazawa">ノーモア特盛。町のウェブ屋が「あえてCMSの機能をダイエットする」ことから提案する理由</a></dt>
+  <dd>深沢 幸治郎</dd>
+  </dl>
+  </td>
+  <td>MovableType</td>
+</tr>
+<tr>
+  <td class="active">15:00</td>
+  <td>SOY CMS</td>
+</tr>
+<tr>
+  <td class="active">15:20</td>
+  <td>休憩</td>
+  <td></td>
+</tr>
+<tr>
+  <td class="active">15:40</td>
+  <td rowspan="2">
+  <dl class="seminar-list">
+  <dt><a class="page-scroll" href="#noda">CMSを軸にした成長するウェブ制作会社の事業≪しくみ≫再構築</a></dt>
+  <dd>野田 純生</dd>
+  </dl>
+  </td>
+  <td>TYPO3</td>
+</tr>
+<tr>
+  <td class="active">16:00</td>
+  <td>WordPress</td>
+</tr>
+<tr>
+  <td class="active">16:20</td>
+  <td>懇親会のご案内</td>
+  <td>-</td>
+</tr>
+<tr>
+  <td class="active">16:30</td>
+  <td>懇親会準備のため、一時退出</td>
+  <td></td>
+</tr>
+<tr>
+  <td class="active">17:30</td>
+  <td>懇親会</td>
+  <td>-</td>
+</tr>
+<tr>
+  <td class="active">19:30</td>
+  <td>懇親会終了</td>
+  <td>-</td>
+</tr>
+
+</tbody>
+</table>
+
+</div>
+<!-- /col-lg-12 -->
+</div>
+<!-- /row -->
+
+</div>
+<!-- container -->
+</section>
+<!-- /timetable --><!-- end timetable Section -->
